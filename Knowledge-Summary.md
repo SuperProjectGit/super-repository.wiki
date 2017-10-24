@@ -19,3 +19,19 @@ tomat_home/conf/Catalina/localhost/下  添加manager.xml
          docBase="${catalina.home}/webapps/manager">  
              <Valve className="org.apache.catalina.valves.RemoteAddrValve" allow="^.*$" />  
 </Context>` 
+
+# Docker
+### docker 配置
+* docker从1.13.1 (2017-02-08)之后命名发生变化，更改为17.09.0-ce (2017-09-26)
+* docker 配置registry http访问
+`{
+  "insecure-registries" : ["myregistrydomain.com:5000"]
+}`，
+文件名称：daemon.json
+Linux:/etc/docker/daemon.json；   windows:C:\ProgramData\docker\config\daemon.json    
+* docker registry 可删除镜像配置
+`storage:
+  filesystem:
+    rootdirectory: /var/lib/registry
+  delete:
+    enabled: false // 默认可删除为false`
