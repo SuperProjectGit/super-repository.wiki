@@ -30,8 +30,11 @@ tomat_home/conf/Catalina/localhost/下  添加manager.xml
 文件名称：daemon.json
 Linux:/etc/docker/daemon.json；   windows:C:\ProgramData\docker\config\daemon.json    
 * docker registry 可删除镜像配置
-`storage:
-  filesystem:
-    rootdirectory: /var/lib/registry
-  delete:
+
+config.yml
+
+`storage:\
+  filesystem:\
+    rootdirectory: /var/lib/registry\
+  delete:\
     enabled: false // 默认可删除为false`
