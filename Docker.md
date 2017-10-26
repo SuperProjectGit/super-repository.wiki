@@ -214,4 +214,65 @@ LABEL指令，添加一个元数据到镜像中。一个镜像中可以有多个
     *.md
     !LICENSE.md
 ```
+# Docker安装 （基于17.06.2-ce，Centos7）
+1. 系统要求
+  正在维护的Centos7以上版本， centos-extras被启用(默认是启用状态)[启用centos-extras](https://wiki.centos.org/AdditionalResources/Repositories)
+2. 卸载旧版本docker
 
+  旧版本被称为docker或者docker-engine，如果之前装有旧版本，需要卸载旧版本，相关依赖一同卸载。
+
+>$ sudo yum remove docker \\
+                  docker-common \\
+                  docker-selinux \\
+                  docker-engine
+
+ /var/lib/docker/路径下的内容将被保留，现在Docker-CE包统称docker-ce
+3. 安装Docker-CE
+* 使用repository安装，这种方式免除了安装和升级的任务，官方推荐的安装方式
+* 下载RPM包手动安装和升级，适用于无外网的隔离环境
+* 使用自动化的便捷脚本安装，适用于测试和开发环境
+
+***
+## 使用repository安装
+
+如果是第一次在一台新的机器上安装，则需要安装repository，之后就可以通过repository进行安装和升级
+* 安装repository
+  1. 安装依赖包，yum-utils包为yum-config-manager包提供了可用性，devicemapper的存储驱动则需要device-mapper-persistent-data和lvm2
+  >$ sudo yum install -y yum-utils \\
+  device-mapper-persistent-data \\
+  lvm2
+  2. 安装 stable repository，即使要使用edge或者test repository,也需要stable repository的支持（docker-ce有两个更新通道 stablet提供可靠的版本，每个季度会更新一次，edge提供新版本，每个月更新一次）
+  >$ sudo yum-config-manager \\
+    --add-repo \\
+    https://download.docker.com/linux/centos/docker-ce.repo
+  3. （可选） 开启edge或者test repository,默认是未启用的
+  >$ sudo yum-config-manager --enable docker-ce-edge
+
+  >$ sudo yum-config-manager --enable docker-ce-test
+  
+  禁用edge或者test repository可以使用如下命令:
+  >$ sudo yum-config-manager --disable docker-ce-edge
+  >$ sudo yum-config-manager --disable docker-ce-test
+* 安装DOCKER CE
+  1. 安装最新版本的docker ce
+  >$ sudo yum install docker-ce
+
+  Note:如果启用了多个docker repository,则在使用yum install或者yum update没有指定版本时，总是会安装最高的版本，可能最高的版本并不是很稳定。
+ 
+  2. 在生产环境，应该使用指定版本的docker，而不是使用最新的版本，查看可用版本
+  >$ yum list docker-ce --showduplicates | sort -r
+
+  >docker-ce.x86_64            17.09.ce-1.el7.centos             docker-ce-stable
+  
+  安装指定版本的docker ce
+  >sudo yum install \<FULLY-QUALIFIED-PACKAGE-NAME\>
+  
+  example:上面列表中的全称版本  docker-ce-17.06.1.ce
+
+  3. 启动docker
+  >$ sudo systemctl start docker
+  4. 运行hello-world镜像检查docker是否正确安装
+  >$ sudo docker run hello-world
+
+  这个命令会下载测试镜像，并且运行一个容器，当容器运行成功，会打印信息然后退出。
+  
