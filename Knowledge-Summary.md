@@ -33,8 +33,8 @@ Linux:/etc/docker/daemon.json；   windows:C:\ProgramData\docker\config\daemon.j
 
 config.yml
 
-`storage:\
-  filesystem:\
-    rootdirectory: /var/lib/registry\
-  delete:\
+`storage:
+  filesystem:
+    rootdirectory: /var/lib/registry
+  delete:
     enabled: false // 默认可删除为false`
