@@ -106,3 +106,6 @@ TEXT 可变长度，最多 65535 个字符
 MEDIUMTEXT 可变长度，最多 16777215（2^24 - 1）个字符 
 
 LONGTEXT 可变长度，最多 4294967295（2^32 - 1）（4G）个字符
+
+# Java byte[] toString not always possible
+java中byte[] toString()并不是所有情况都适用，在使用的inputStream中的二进制流byte[]使用了toString()后，数据会不准确，会变得不可逆！
