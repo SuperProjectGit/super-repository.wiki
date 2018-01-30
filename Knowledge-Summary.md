@@ -109,3 +109,5 @@ LONGTEXT 可变长度，最多 4294967295（2^32 - 1）（4G）个字符
 
 # Java byte[] toString not always possible
 java中byte[] toString()并不是所有情况都适用，在使用的inputStream中的二进制流byte[]使用了toString()后，数据会不准确，会变得不可逆！
+# java普通类的加载顺序
+静态代码按照顺序初始化 -> 父类构造函数 -> 变量初始化 -> 实例代码块 -> 自身构造函数
