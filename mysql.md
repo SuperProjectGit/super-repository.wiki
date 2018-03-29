@@ -101,3 +101,38 @@
 * 事务1正在更新A表中的记录时，则事务2不能读取A表的任意记录，更不可能对A表做更新、新增、删除，直到事务1结束
 
 这是最高的隔离级别，它通过强制事务排序，使之不可能相互冲突，从而解决幻读问题。简言之，它是在每个读的数据行上加上共享锁。在这个级别，可能导致大量的超时现象和锁竞争。
+# 一个SQL查询出每门课程的成绩都大于80的学生姓名
+## 方法一
+思路：采用逆向思维想想。。。。。。求三门成绩都大于80的人，也可以是使先查出有成绩小于80 的人，再除去这些人不就是三门成绩都大于80的人了么？
+
+具体办法：先扫描表，查出有成绩小于80的人的姓名，然后再次扫描表，用not in 或not exists 方法。
+
+//not in 
+`SELECT DISTINCT A.name FROM Student A 
+WHERE A.name not in(
+SELECT Distinct S.name FROM Student S WHERE S.score <80)`
+
+//not exists
+`SELECT DISTINCT A.name From Student A  
+where not exists (SELECT 1 From Student S Where  S.score <80 AND S.name =A.name)
+`
+/*exists 详解
+
+取出 外表第一条数据 ，然后与内表  根据连接条件 ，
+形成一条或多条数据，判断这些生成的数据中是否存在
+或者是不存在符合where条件的 。结果为ture的那条外表
+记录旧被查询出来！
+
+实例过程： 取出外表的第一条记录， 
+和内表通过姓名条件连接，这时候产生2两记录，
+根据 not exists是判断不存在。 条件是 score<80 .
+而这两条记录存在一条记录小于80，所以于not exists 不符合，
+该条记录不被查出。
+
+*/
+
+## 方法二
+`SELECT S.name
+FROM Student S
+GROUP BY S.name
+Having MIN(S.score)>=80`
