@@ -495,3 +495,11 @@ keystoreFile="d:/tomcat2/conf/shnlap93.jks" keystorePass="aaaaaa"
 大家看看，这就提高了多少倍？这还只是在没有改动代码的情况下得到的改善，现在明白了好好的调优一
 
 个apache和tomcat其实是多么的重要了？如果加上后面的代码、SQL的调优、数据库的调优。。。。。。所以我在上一个工程中有单笔交易性能（无论是吞吐量、响应时间）提高了80倍这样的极端例子的存在。
+# tomcat解析http协议
+## 连接器负责接收请求,处理器负责解析请求,每个处理器拥有自己的Request和Response对象,这两个对象可以重复使用
+## 处理器处理流程
+* 解析连接信息:设置Internet地址和代理信息
+* 解析请求行:请求方法,URI,协议版本，查询参数(如果有),keep-alive属性,session ID(如果禁用了cookie),标准化URI地址
+* 解析请求头:将请求头设置到对应的属性中,其中有几个重要的属性,cookie,content-length和content-type(在处理正文时会用到),conection(主要检查是否close值)
+* 解析参数:先解析URI中的查询参数,再解析正文中的参数
+* 调用容器的invoke方法
