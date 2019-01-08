@@ -515,3 +515,15 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 3、printf “0x%x ”线程PID： 0x431  // 将线程PID转换为 16进制，为后面查找 jstack 日志做准备
 
 4、jstack  进程PID | vim +/十六进制线程PID -        // 例如：jstack 1040|vim +/0x431 -
+# 消息顺序性
+1.要“有序”，先得有衡量“有序”的标尺，可以是客户端标尺，可以是服务端标尺；
+
+2.大部分业务能够接受大范围趋势有序，小范围误差；绝对有序的业务，可以借助服务器绝对时序的能力；
+
+3.单点序列化，是一种常见的保证多机时序统一的方法，典型场景有db主从一致，gfs多文件一致；
+
+4.单对单聊天，只需保证发出的时序与接收的时序一致，可以利用客户端seq；
+
+5.群聊，只需保证所有接收方消息时序一致，需要利用服务端seq，方法有两种，一种单点绝对时序，另一种id串行化；
+
+[Reference](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651961910&idx=1&sn=4eda5b5c327bbaaf5ff1ac344ca9a499&chksm=bd2d0fea8a5a86fc56b80d197876a17bd24c989c15d89abf8d2b356a1f6dc3756cc5b78c9f58&mpshare=1&scene=1&srcid=0104LjL6LqjOj5lPcqCL8gio#rd)
