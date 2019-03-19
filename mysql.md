@@ -139,3 +139,4 @@ Having MIN(S.score)>=80`
 
 # REF
 [mysql索引](https://mp.weixin.qq.com/s?__biz=MzAwNTQ4MTQ4NQ==&mid=2453562257&idx=1&sn=fda8b194e0be1d3c8985577c78c7e799&chksm=8cd136f3bba6bfe561fc1f44d84b06a8f216c068dab79bd7fe27f7e7a113df855e628a5292fa&mpshare=1&scene=1&srcid=#rd)
+[insert加锁机制](https://blog.csdn.net/and1kaney/article/details/51214001)
