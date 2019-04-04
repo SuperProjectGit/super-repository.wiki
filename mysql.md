@@ -143,3 +143,5 @@ Having MIN(S.score)>=80`
 [insert加锁机制](https://blog.csdn.net/and1kaney/article/details/51214001)
 
 [BTree](https://blog.csdn.net/ifollowrivers/article/details/73614549)
+
+[select锁](https://mp.weixin.qq.com/s?__biz=MzU0OTE4MzYzMw==&mid=2247485504&idx=2&sn=b8ba9d002e7a9674836f787849435bbd&chksm=fbb281beccc508a82d58e5523747985bca6a199feb15b740cf0d60178e0471228db44930784e&mpshare=1&scene=1&srcid=11155mRK4lk6N2FtYllWP526#rd)
