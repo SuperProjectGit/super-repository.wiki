@@ -69,6 +69,8 @@ Proposer B 过后也收到了两个提议响应，因此也开始发送接受请
 ![](https://github.com/SuperProjectGit/super-repository/blob/master/22.png)
 
 
+***
+
 # Raft（14年）：简化，更容易理解，也更容易实现。
 
  引入主节点，通过竞选。
