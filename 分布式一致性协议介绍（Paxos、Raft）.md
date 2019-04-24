@@ -66,7 +66,7 @@ Proposer B 过后也收到了两个提议响应，因此也开始发送接受请
 
  Acceptor 接收到接受请求时，如果序号大于等于该 Acceptor 承诺的最小序号，那么就发送通知给所有的 Learner。当 Learner 发现有大多数的 Acceptor 接收了某个提议，那么该提议的提议值就被 Paxos 选择出来。
 
-![](https://images2018.cnblogs.com/blog/965360/201804/965360-20180401205329860-264138679.png)
+![](https://github.com/SuperProjectGit/super-repository/blob/master/22.png)
 
 
 # Raft（14年）：简化，更容易理解，也更容易实现。
