@@ -540,3 +540,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [监控Monitor](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651961930&idx=1&sn=f2008355d7f11c83f9629c970e2a4456&chksm=bd2d0f968a5a8680a1c3897c6f28c3b6f729cb1c9c458d63b4faf058c634fc7f8fa6ac1a51b9&mpshare=1&scene=1&srcid=0122kRsG0C0hHk9czN2T1yMN#rd)
 
 [tomcat架构](https://mp.weixin.qq.com/s?__biz=MzAxNzA1ODY2OA==&mid=203482845&idx=1&sn=652bbebbc3c2bd676f5f134bb055b55c&mpshare=1&scene=1&srcid=01119pidlFqeNHRAD7plueLv#rd)
+
+[java内存模型](https://www.infoq.cn/article/java-memory-model-1)
