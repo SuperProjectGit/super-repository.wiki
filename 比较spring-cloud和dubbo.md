@@ -51,11 +51,6 @@ Spring Cloud由众多子项目组成，如Spring Cloud Config、Spring Cloud Net
 
 鉴于服务发现对服务化架构的重要性，再补充一点：Dubbo 实践通常以ZooKeeper 为注册中心（Dubbo 原生支持的Redis 方案需要服务器时间同步，且性能消耗过大）。针对分布式领域著名的CAP理论（C——数据一致性，A——服务可用性，P——服务对网络分区故障的容错性），Zookeeper 保证的是CP ，但对于服务发现而言，可用性比数据一致性更加重要 ，而 Eureka 设计则遵循AP原则 。
 
-作者：纯洁的微笑
-链接：https://www.zhihu.com/question/45413135/answer/128315403
-来源：知乎
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
-
 ## 为什么选择使用Spring Cloud而放弃了Dubbo
 
 可能大家会问，为什么选择了使用Dubbo之后，而又选择全面使用Spring Cloud呢？其中有几个原因：
@@ -75,3 +70,5 @@ Spring 推出Spring Boot/Cloud也是因为自身的很多原因。Spring最初�
 总结一下，dubbo曾经确实很牛逼，但是Spring Cloud是站在近些年技术发展之上进行开发，因此更具技术代表性。
 
 spring cloud整机，dubbo需要自己组装；整机的性能有保证，组装的机子更自由。
+
+![](https://user-gold-cdn.xitu.io/2018/11/7/166ec006b1536f43?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
