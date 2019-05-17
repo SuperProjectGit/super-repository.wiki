@@ -535,6 +535,35 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 1. on条件是在生成临时表时使用的条件，它不管on中的条件是否为真，都会返回左边表中的记录。
 
 2. where条件是在临时表生成好后，再对临时表进行过滤的条件。这时已经没有left join的含义（必须返回左边表的记录）了，条件不为真的就全部过滤掉。
+# spring boot MultipartResolver为空问题
+1. spring mvc使用的是CommonsMultipartResolver，spring boot默认使用的是StandardServletMultipartResolver
+
+如果从spring mvc切换到spring boot，上传文件使用的是相对路径，StandardServletMultipartResolver会将文件生成一个文件夹，造成在数据转换的时候获取不到上传文件。以下为StandardServletMultipartResolver写文件时的判断。
+`public void write(String fileName) throws IOException {
+    File file = new File(fileName);
+    if (!file.isAbsolute()) {
+      file = new File(this.location, fileName);
+    }
+
+    try {
+      this.fileItem.write(file);
+    } catch (Exception var4) {
+      throw new IOException(var4);
+    }
+  }`
+
+如果需要继续使用默认的方式，则在配置文件中定义location，并且修改之前的上传方法，改动会比较大。建议继续使用CommonsMultipartResolver，添加CommonsMultipartResolver，同时将默认的multipart的enabled设置为false（如果两个同时开启，则默认的multipart会优先消费掉文件流，导致在CommonsMultipartResolver无法获取到文件）
+
+`@Bean
+  public MultipartResolver getMultipartResolver() {
+    CommonsMultipartResolver commonsMultipartResolver = new CommonsMultipartResolver();
+    commonsMultipartResolver.setResolveLazily(true);
+    commonsMultipartResolver.setDefaultEncoding("UTF-8");
+    commonsMultipartResolver.setMaxInMemorySize(52428800);
+    commonsMultipartResolver.setMaxUploadSize(52428800);
+    return commonsMultipartResolver;
+  }`
+
 
 # REF
 [监控Monitor](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651961930&idx=1&sn=f2008355d7f11c83f9629c970e2a4456&chksm=bd2d0f968a5a8680a1c3897c6f28c3b6f729cb1c9c458d63b4faf058c634fc7f8fa6ac1a51b9&mpshare=1&scene=1&srcid=0122kRsG0C0hHk9czN2T1yMN#rd)
