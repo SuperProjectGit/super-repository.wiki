@@ -575,3 +575,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [开发者工具](https://www.infoq.cn/article/1jV*BDxGwld6CWDVIt48)
 
 [Intellij Idea插件](https://mp.weixin.qq.com/s?__biz=MzI1MTIzMzI2MA==&mid=2650564034&idx=2&sn=a2662cf39bf168be42c903b9b5bdc2cc&chksm=f1fed341c6895a5724fa9b2aef91379baac23dfbf46db0619734f7e2371db7c51c8c962b0d2e&mpshare=1&scene=1&srcid=#rd)
+
+[微信后台架构及基础设施设计与实践](https://mp.weixin.qq.com/s/vDhDa9PD_wu0lYvaDff8vw)
