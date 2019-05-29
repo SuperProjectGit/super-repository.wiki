@@ -579,3 +579,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [微信后台架构及基础设施设计与实践](https://mp.weixin.qq.com/s/vDhDa9PD_wu0lYvaDff8vw)
 
 [沟通技巧](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651962265&idx=1&sn=d794a9fd35191f4a8deab8ee3d9e411b&chksm=bd2d0e458a5a8753649105132f74ed08af9f18d2f8a13ca657be57aded1b11be1011dbc1aaa8&mpshare=1&scene=1&srcid=#rd)
+
+[Apache Flink](https://zh.ververica.com/developers/flink-training-course1)
