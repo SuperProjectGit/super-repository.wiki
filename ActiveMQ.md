@@ -39,3 +39,5 @@
 系统前后端隔离 
 
 (1) 前后端隔离，屏蔽高安全区
+# REF
+[MQ对比](https://mp.weixin.qq.com/s?__biz=MzAxNjk4ODE4OQ==&mid=2247485609&idx=1&sn=171e9e633f65f225eee2421ea5ba36fe&chksm=9bed29dbac9aa0cd919c9410ea43645c670d8d843fa765c77150691a7dc94d277986c74695b4&mpshare=1&scene=1&srcid=#rd)
