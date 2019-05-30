@@ -581,3 +581,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [沟通技巧](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651962265&idx=1&sn=d794a9fd35191f4a8deab8ee3d9e411b&chksm=bd2d0e458a5a8753649105132f74ed08af9f18d2f8a13ca657be57aded1b11be1011dbc1aaa8&mpshare=1&scene=1&srcid=#rd)
 
 [Apache Flink](https://zh.ververica.com/developers/flink-training-course1)
+
+[linux入侵记录](https://mp.weixin.qq.com/s?__biz=MzA4Nzg5Nzc5OA==&mid=2651677446&idx=1&sn=37ec373c2d063b8669453572be37dd78&chksm=8bcba0afbcbc29b9d4ca7d1a7b7e3a5c54225342d48c3af7c8b8491db895e692c0cd6960b161&mpshare=1&scene=1&srcid=#rd)
