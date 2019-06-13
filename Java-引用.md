@@ -437,3 +437,5 @@ WeakHashMap 用弱引用承载映射键，这使得应用程序不再使用键�
 引用队列是垃圾收集器向应用程序返回关于对象生命周期的信息的主要方法。弱引用有个构造函数取引用队列作为参数。如果用关联的引用队列创建弱引用，在弱引用对象成为 GC 候选对象时，这个引用对象就在引用清除后加入到引用队列中（具体参考上文软引用示例）。
 
 WeakHashMap 有一个名为 expungeStaleEntries() 的私有方法，大多数 Map 操作中会调用它，它去掉引用队列中所有失效的引用，并删除关联的映射。
+
+[软引用反射造成的GC](https://mp.weixin.qq.com/s?__biz=MzU0OTk3ODQ3Ng==&mid=2247485387&idx=1&sn=00905b3017ac05bcfc82e55d088708c7&chksm=fba6efc8ccd166de57cb9fe560fd2832b4dbc1fceb160dca85e20fd8aa7b4f5c2390b99221dc&mpshare=1&scene=1&srcid=#rd)
