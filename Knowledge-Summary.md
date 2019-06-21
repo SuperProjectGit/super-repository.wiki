@@ -585,3 +585,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [linux入侵记录](https://mp.weixin.qq.com/s?__biz=MzA4Nzg5Nzc5OA==&mid=2651677446&idx=1&sn=37ec373c2d063b8669453572be37dd78&chksm=8bcba0afbcbc29b9d4ca7d1a7b7e3a5c54225342d48c3af7c8b8491db895e692c0cd6960b161&mpshare=1&scene=1&srcid=#rd)
 
 [JVM](https://mp.weixin.qq.com/s/5H6UHcP6kvR2X5hTj_SBjA?)
+
+[深度学习](http://paddlepaddle.org/documentation/docs/zh/1.4/beginners_guide/quick_start_cn.html)
