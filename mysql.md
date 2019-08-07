@@ -148,3 +148,5 @@ mysql进行表关联查询时，关联字段两个表字段类型不一致时，
 [BTree](https://blog.csdn.net/ifollowrivers/article/details/73614549)
 
 [select锁](https://mp.weixin.qq.com/s?__biz=MzU0OTE4MzYzMw==&mid=2247485504&idx=2&sn=b8ba9d002e7a9674836f787849435bbd&chksm=fbb281beccc508a82d58e5523747985bca6a199feb15b740cf0d60178e0471228db44930784e&mpshare=1&scene=1&srcid=11155mRK4lk6N2FtYllWP526#rd)
+
+[MySQL 慢查询的因素](https://mp.weixin.qq.com/s?__biz=MzA5NDg3MjAwMQ==&mid=2457103238&idx=1&sn=c4141ebdba16ff9f0f88ff5df3a50207&chksm=87c8c328b0bf4a3ec1192239dcb61d4ee4474624b41eaaed36337da208bdf4277f1b6728f17a&mpshare=1&scene=1&srcid=0619GR7NL45f4dYkJ8o4dffu#rd)
