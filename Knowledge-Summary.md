@@ -574,6 +574,10 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 
 5.加锁和释放锁的性能要好。
 
+## 三种实现方式
+* 基于数据库的实现方式 公共表
+* redis锁 setnx
+* zookeeper实现
 # REF
 [监控Monitor](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651961930&idx=1&sn=f2008355d7f11c83f9629c970e2a4456&chksm=bd2d0f968a5a8680a1c3897c6f28c3b6f729cb1c9c458d63b4faf058c634fc7f8fa6ac1a51b9&mpshare=1&scene=1&srcid=0122kRsG0C0hHk9czN2T1yMN#rd)
 
