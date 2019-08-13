@@ -563,7 +563,16 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
     commonsMultipartResolver.setMaxUploadSize(52428800);
     return commonsMultipartResolver;
   }`
+# 分布式锁
+1.首先保证在分布式的环境中，同一个方法只能被同一个服务器上的一个线程执行。
 
+2.锁要可重入，严重一点的场景不能获取锁之后如果需要再次获取时发现不能获取了，造成死锁。
+
+3.锁要可阻塞。这一般只要保证有个超时时间就行。
+
+4.高可用的加锁和释放锁功能。
+
+5.加锁和释放锁的性能要好。
 
 # REF
 [监控Monitor](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651961930&idx=1&sn=f2008355d7f11c83f9629c970e2a4456&chksm=bd2d0f968a5a8680a1c3897c6f28c3b6f729cb1c9c458d63b4faf058c634fc7f8fa6ac1a51b9&mpshare=1&scene=1&srcid=0122kRsG0C0hHk9czN2T1yMN#rd)
