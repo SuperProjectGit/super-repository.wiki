@@ -614,3 +614,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [业务与技术](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247491037&idx=1&sn=9183681c604261cb1b4d4983a3b4d521&chksm=e92920d2de5ea9c4fcf82bd80bd349dc1c2d81a6a5868acbadd2534560ab40bd1a9656b7c269&mpshare=1&scene=1&srcid=&sharer_sharetime=1565748751471&sharer_shareid=ad69fa600a071305b0ce81c8c79fa74e#rd)
 
 [分库分表](https://juejin.im/post/5d4b6dc1f265da03c1288332?utm_source=gold_browser_extension)
+
+[JVM优化](https://mp.weixin.qq.com/s?__biz=MzU0OTk3ODQ3Ng==&mid=2247485923&idx=1&sn=38428d30b86a4f0c5ac5ed46028a0acf&chksm=fba6e1e0ccd168f653b8013f7af215789cd938cfdebac309221f0d54b87867fec2c32cbb6f59&mpshare=1&scene=1&srcid=&sharer_sharetime=1564364608316&sharer_shareid=ad69fa600a071305b0ce81c8c79fa74e#rd)
