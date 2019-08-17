@@ -607,4 +607,4 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 
 [flink有赞](https://www.jianshu.com/p/64a195bc9aae)
 
-[flink tecent](https://mp.weixin.qq.com/s/zIp_14_hgRRa0sKCW4Vejw)
+[flink tencent](https://mp.weixin.qq.com/s/zIp_14_hgRRa0sKCW4Vejw)
