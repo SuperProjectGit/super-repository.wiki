@@ -618,3 +618,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [JVM优化](https://mp.weixin.qq.com/s?__biz=MzU0OTk3ODQ3Ng==&mid=2247485923&idx=1&sn=38428d30b86a4f0c5ac5ed46028a0acf&chksm=fba6e1e0ccd168f653b8013f7af215789cd938cfdebac309221f0d54b87867fec2c32cbb6f59&mpshare=1&scene=1&srcid=&sharer_sharetime=1564364608316&sharer_shareid=ad69fa600a071305b0ce81c8c79fa74e#rd)
 
 [技术中台](https://mp.weixin.qq.com/s?__biz=MzU0OTk3ODQ3Ng==&mid=2247485956&idx=1&sn=dc49656baf9852055eb7069c1a3a9cff&chksm=fba6e207ccd16b11945db73d2af1ec377fd019d335188e2ca162539068e97bc7eed5bbd9af18&mpshare=1&scene=1&srcid=&sharer_sharetime=1564968274501&sharer_shareid=ad69fa600a071305b0ce81c8c79fa74e#rd)
+
+[正则表达式](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649743340&idx=1&sn=716328076ae4b890f8c8bd76460a8367&chksm=bed34c9789a4c581dcfadb63222babec4c08d1d8128cc3f8b1c9cb04e00e9f5d113bb0a5f1b6&mpshare=1&scene=23&srcid=&sharer_sharetime=1564545274201&sharer_shareid=95fca03e70182efe33925cb21e3185bb#rd)
