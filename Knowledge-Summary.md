@@ -606,3 +606,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [区块链](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651961053&idx=1&sn=3024883bb55450b6d92380cb9f90afaf&chksm=bd2d03018a5a8a1758b6bbd47a473525e84f41ccb7d9cb02373d02a4d156f114d919ee2c13ab&scene=21#wechat_redirect)
 
 [flink有赞](https://www.jianshu.com/p/64a195bc9aae)
+
+[flink tecent](https://mp.weixin.qq.com/s/zIp_14_hgRRa0sKCW4Vejw)
