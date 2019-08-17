@@ -610,3 +610,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [flink tencent](https://mp.weixin.qq.com/s/zIp_14_hgRRa0sKCW4Vejw)
 
 [神经网络与深度学习](https://nndl.github.io/)
+
+[业务与技术](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247491037&idx=1&sn=9183681c604261cb1b4d4983a3b4d521&chksm=e92920d2de5ea9c4fcf82bd80bd349dc1c2d81a6a5868acbadd2534560ab40bd1a9656b7c269&mpshare=1&scene=1&srcid=&sharer_sharetime=1565748751471&sharer_shareid=ad69fa600a071305b0ce81c8c79fa74e#rd)
