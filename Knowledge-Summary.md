@@ -622,3 +622,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [正则表达式](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649743340&idx=1&sn=716328076ae4b890f8c8bd76460a8367&chksm=bed34c9789a4c581dcfadb63222babec4c08d1d8128cc3f8b1c9cb04e00e9f5d113bb0a5f1b6&mpshare=1&scene=23&srcid=&sharer_sharetime=1564545274201&sharer_shareid=95fca03e70182efe33925cb21e3185bb#rd)
 
 [程序编译与代码优化](https://www.cnblogs.com/baronzhang/p/11108322.html)
+
+[kafka](https://mp.weixin.qq.com/s?__biz=MzA5MTc0NTMwNQ==&mid=2650717942&idx=2&sn=fe13023ee8d4b0cb98f268409d0baccf&chksm=887da380bf0a2a96a2c78e131604c86ae0251ab8672e4dd47e5540caaec0fc2124be8484b878&mpshare=1&scene=23&srcid=&sharer_sharetime=1567474032304&sharer_shareid=95fca03e70182efe33925cb21e3185bb#rd)
