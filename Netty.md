@@ -30,3 +30,5 @@ Netty中的Reactor模型主要由多路复用器(Acceptor)、事件分发器(Dis
 [NIO原理](https://blog.csdn.net/charjay_lin/article/details/81810922)
 
 [IO模型](https://www.cnblogs.com/crazymakercircle/p/10225159.html)
+
+[NIO](https://www.jianshu.com/p/5742c8cebf36)
