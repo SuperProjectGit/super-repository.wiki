@@ -26,3 +26,5 @@ Netty中的Reactor模型主要由多路复用器(Acceptor)、事件分发器(Dis
 ![](https://upload-images.jianshu.io/upload_images/2184951-7af88a4ac1742965.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/556)
 
 事实上，Netty的线程模型并非固定不变，在启动辅助类中创建不同的EventLoopGroup实例并通过适当的参数配置，就可以支持上述三种Reactor线程模型。正是因为Netty对Reactor线程模型的支持提供了灵活的定制能力，所以可以满足不同业务场景的性能需求。
+
+[NIO原理](https://blog.csdn.net/charjay_lin/article/details/81810922)
