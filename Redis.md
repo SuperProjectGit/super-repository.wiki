@@ -47,4 +47,7 @@ Redis可以使用主从同步，从从同步。第一次同步时，主节点做
 Redis Sentinal着眼于高可用，在master宕机时会自动将slave提升为master，继续提供服务。
 
 Redis Cluster着眼于扩展性，在单个redis内存不足时，使用Cluster进行分片存储。
+
 [redis解决方案](https://www.toutiao.com/a6666967768597791244/?tt_from=weixin&utm_campaign=client_share&wxshare_count=1&timestamp=1552298570&app=news_article&utm_source=weixin&iid=65056340930&utm_medium=toutiao_ios&group_id=6666967768597791244)
+
+[七问redis](https://mp.weixin.qq.com/s?__biz=MzA5MTc0NTMwNQ==&mid=2650718145&idx=1&sn=158a33d2305be58d6e107d44119a24fd&chksm=887da2b7bf0a2ba149bb6e4929510c0ee3f081e1847be613fdd8f94e63d82e444ad942436cc9&mpshare=1&scene=23&srcid=&sharer_sharetime=1568079521575&sharer_shareid=95fca03e70182efe33925cb21e3185bb#rd)
