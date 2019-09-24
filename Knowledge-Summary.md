@@ -634,3 +634,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [projectreactor](http://springcloud.cn/view/366)
 
 [常见的hash算法及其原理](https://blog.csdn.net/Beyond_2016/article/details/81286360)
+
+[jdk-1.8-ForkJoinPool实现原理](https://www.jianshu.com/p/de025df55363)
