@@ -638,3 +638,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [jdk-1.8-ForkJoinPool实现原理](https://www.jianshu.com/p/de025df55363)
 
 [volatile和Cache一致性协议之MESI](https://blog.csdn.net/jjavaboy/article/details/77164474)
+
+[GraalVM](https://juejin.im/post/5ad7372f6fb9a045e511b0a4)
