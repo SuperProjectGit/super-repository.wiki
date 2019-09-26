@@ -12,3 +12,7 @@
 ⑤ XmlWebApplicationContext:从web应用下的一个或多个xml配置文件加载上下文定义，适用于xml配置方式。
 
 spring 默认的上下文是：web->context->ContextLoader.properties 里边配置的XmlWebApplicationContext
+# REF
+[spring event](https://blog.csdn.net/java_collect/article/details/81156529)
+
+[spring event 源码](https://www.jianshu.com/p/21984b08875c)
