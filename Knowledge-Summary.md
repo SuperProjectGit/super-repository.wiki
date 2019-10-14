@@ -640,3 +640,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [volatile和Cache一致性协议之MESI](https://blog.csdn.net/jjavaboy/article/details/77164474)
 
 [GraalVM](https://juejin.im/post/5ad7372f6fb9a045e511b0a4)
+
+[分布式事务](https://mp.weixin.qq.com/s?__biz=Mzg2MjEwMjI1Mg==&mid=2247489689&idx=2&sn=65f304dc673e5df1a4087d0facf664bb&chksm=ce0daf1af97a260c47976497c3d7cee02f05566a9db712e344eeffeea10d7f59e34416632a0b&mpshare=1&scene=23&srcid=&sharer_sharetime=1570867869977&sharer_shareid=0a40f6ab14ff732d4364256dbb11fe3a#rd)
