@@ -644,3 +644,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [分布式事务](https://mp.weixin.qq.com/s?__biz=Mzg2MjEwMjI1Mg==&mid=2247489689&idx=2&sn=65f304dc673e5df1a4087d0facf664bb&chksm=ce0daf1af97a260c47976497c3d7cee02f05566a9db712e344eeffeea10d7f59e34416632a0b&mpshare=1&scene=23&srcid=&sharer_sharetime=1570867869977&sharer_shareid=0a40f6ab14ff732d4364256dbb11fe3a#rd)
 
 [常用的 Chrome 扩展（部分需翻墙）](https://chrome.google.com/webstore/detail/web%E5%89%8D%E7%AB%AF%E5%8A%A9%E6%89%8Bfehelper/pkgccpejnmalmdinmhkkfafefagiiiad?hl=zh-CN)
+
+[JavaScript 执行机制](https://mp.weixin.qq.com/s/nQgsEQorv00fr4XqU764bA)
