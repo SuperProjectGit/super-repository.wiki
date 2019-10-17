@@ -51,3 +51,5 @@ Redis Cluster着眼于扩展性，在单个redis内存不足时，使用Cluster�
 [redis解决方案](https://www.toutiao.com/a6666967768597791244/?tt_from=weixin&utm_campaign=client_share&wxshare_count=1&timestamp=1552298570&app=news_article&utm_source=weixin&iid=65056340930&utm_medium=toutiao_ios&group_id=6666967768597791244)
 
 [七问redis](https://mp.weixin.qq.com/s?__biz=MzA5MTc0NTMwNQ==&mid=2650718145&idx=1&sn=158a33d2305be58d6e107d44119a24fd&chksm=887da2b7bf0a2ba149bb6e4929510c0ee3f081e1847be613fdd8f94e63d82e444ad942436cc9&mpshare=1&scene=23&srcid=&sharer_sharetime=1568079521575&sharer_shareid=95fca03e70182efe33925cb21e3185bb#rd)
+
+[Redis内存](https://mp.weixin.qq.com/s?__biz=MzI3ODcxMzQzMw==&mid=2247491125&idx=2&sn=38b8fe0def22de8da49d49b42793dee9&chksm=eb539b03dc241215d5860327cacf923cf2aa709635f2bc6f14a098721dcb4fe717008c460636&mpshare=1&scene=1&srcid=&sharer_sharetime=1571102338448&sharer_shareid=ad69fa600a071305b0ce81c8c79fa74e#rd)
