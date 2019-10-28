@@ -122,3 +122,5 @@ HTTP / 2的另一个强大的新功能是服务器为单个客户端请求发送
 * 客户端正在传输数据流5的数据帧，这表明HEADERS帧已在先传输。
 
 当然，上述分析基于实际HTTP / 2交换的简化表示，但它仍然说明了新协议的许多优点和特点.
+
+[http2.0](https://mp.weixin.qq.com/s?__biz=MzIxMjE5MTE1Nw==&mid=2653192606&idx=1&sn=4223ec038af9895033cf53fa7e15fed1&chksm=8c99f344bbee7a52acb3463a6c6ea0c3dab7f64eb2b22cdf955257d978743e60a10077f9fb75&mpshare=1&scene=1&srcid=1027FlpqLgSw7jBKUIyJnzTo&sharer_sharetime=1572140242374&sharer_shareid=46805a65b1b48f9b36dd3909f787d301#rd)
