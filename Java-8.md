@@ -682,5 +682,10 @@ org.springframework.core-3.0.5.RELEASE.jar -> C:\Program Files\Java\jdk1.8.0\jre
 6. Java虚拟机（JVM）的新特性
 
 PermGen空间被移除了，取而代之的是Metaspace（JEP 122）。JVM选项-XX:PermSize与-XX:MaxPermSize分别被-XX:MetaSpaceSize与-XX:MaxMetaspaceSize所代替。
+* JRockit融合需要，JRockit中是没有永久代的概念
+* 元数据区直接放在本地内存，理论上最大的空间为剩余的本地内存大小，永久代放在jvm内存中，需要进行配置，如果类加载的数量不确定，会出现内存溢出的情况。
+* 一个类加载器对应一个存储块，更好的进行类回收。
+
+[JEP 122: Remove the Permanent Generation](http://openjdk.java.net/jeps/122)
 
 [stream原理](https://www.cnblogs.com/CarpenterLee/p/6637118.html)
