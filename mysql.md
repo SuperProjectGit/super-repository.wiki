@@ -152,3 +152,5 @@ mysql进行表关联查询时，关联字段两个表字段类型不一致时，
 [MySQL 慢查询的因素](https://mp.weixin.qq.com/s?__biz=MzA5NDg3MjAwMQ==&mid=2457103238&idx=1&sn=c4141ebdba16ff9f0f88ff5df3a50207&chksm=87c8c328b0bf4a3ec1192239dcb61d4ee4474624b41eaaed36337da208bdf4277f1b6728f17a&mpshare=1&scene=1&srcid=0619GR7NL45f4dYkJ8o4dffu#rd)
 
 [mysql 加锁过程](https://www.cnblogs.com/crazylqy/p/7612230.html)
+
+[mysql redolog](https://www.jianshu.com/p/4bcfffb27ed5)
