@@ -656,3 +656,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [BFS&DFS](https://blog.csdn.net/weixin_40953222/article/details/80544928)
 
 [动态规划](https://blog.csdn.net/zw6161080123/article/details/80639932)
+
+[hash算法](https://mp.weixin.qq.com/s?__biz=MzU2MTkwMTE4Nw==&mid=2247487922&idx=2&sn=05cf6e719859cc2171210e5747d71967&chksm=fc70ea5ecb076348755a076a3026ff31a57adc750d2962178f9904b4c1c84f90c47862c284cd&mpshare=1&scene=23&srcid=&sharer_sharetime=1575258704891&sharer_shareid=95fca03e70182efe33925cb21e3185bb#rd)
