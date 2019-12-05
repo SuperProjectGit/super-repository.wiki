@@ -183,3 +183,5 @@ ssh-keygen -C "glowd@gmail.com"
 那么，我们看到最后生成的key里面，是包含了这个comment的。这是事实，不过在验证时，glowd@gmail.com后面的这部分是没有作用的，你可以任意修改。
 
 [内存映射mmap原理分析](https://mp.weixin.qq.com/s?__biz=MzI3NzA5MzUxNA==&mid=2664605950&idx=1&sn=8ba03bfd50533b2f02f99d091dec8d67&chksm=f04d851bc73a0c0d19f8abb01a996a660f31439537dc7bbd947dfe6314e0078bbe87babc25e6&mpshare=1&scene=1&srcid=0922pygK4PGjAqxtlnag8nGT&sharer_sharetime=1569120784316&sharer_shareid=ad69fa600a071305b0ce81c8c79fa74e#rd)
+
+[select poll epoll](https://www.cnblogs.com/aspirant/p/9166944.html)
