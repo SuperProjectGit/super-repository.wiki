@@ -659,4 +659,6 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 
 [hash算法](https://mp.weixin.qq.com/s?__biz=MzU2MTkwMTE4Nw==&mid=2247487922&idx=2&sn=05cf6e719859cc2171210e5747d71967&chksm=fc70ea5ecb076348755a076a3026ff31a57adc750d2962178f9904b4c1c84f90c47862c284cd&mpshare=1&scene=23&srcid=&sharer_sharetime=1575258704891&sharer_shareid=95fca03e70182efe33925cb21e3185bb#rd)
 
+[算法pdf(英文)](http://algorithmics.lsi.upc.edu/docs/Dasgupta-Papadimitriou-Vazirani.pdf)
+
 [玉伯：成长之路](https://mp.weixin.qq.com/s?__biz=Mzg5NDEyMzA2NQ==&mid=2247484623&idx=1&sn=61d9781a25267d8d063afe51708ac42c&chksm=c0252999f752a08fe2243ebdb9d406fede50e9dc38b3ed2736146e34f340e4b94149371a68dd&mpshare=1&scene=1&srcid=&sharer_sharetime=1575853995913&sharer_shareid=268d91857fbd99684d42b4b3d4b21c1a#rd)
