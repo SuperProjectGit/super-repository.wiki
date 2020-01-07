@@ -578,6 +578,7 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 * 基于数据库的实现方式 公共表
 * redis锁 setnx
 * zookeeper实现
+
 # REF
 [监控Monitor](https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&mid=2651961930&idx=1&sn=f2008355d7f11c83f9629c970e2a4456&chksm=bd2d0f968a5a8680a1c3897c6f28c3b6f729cb1c9c458d63b4faf058c634fc7f8fa6ac1a51b9&mpshare=1&scene=1&srcid=0122kRsG0C0hHk9czN2T1yMN#rd)
 
@@ -664,3 +665,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [玉伯：成长之路](https://mp.weixin.qq.com/s?__biz=Mzg5NDEyMzA2NQ==&mid=2247484623&idx=1&sn=61d9781a25267d8d063afe51708ac42c&chksm=c0252999f752a08fe2243ebdb9d406fede50e9dc38b3ed2736146e34f340e4b94149371a68dd&mpshare=1&scene=1&srcid=&sharer_sharetime=1575853995913&sharer_shareid=268d91857fbd99684d42b4b3d4b21c1a#rd)
 
 [工作方法论](https://chuansongme.com/n/245749)
+
+[flink入门到进阶](https://www.infoq.cn/theme/28)
