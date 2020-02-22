@@ -6,3 +6,4 @@
 ### 超越智商：为什么聪明人也会做蠢事
 ### 领导梯队
 [重构改善既有代码设计](https://www.kancloud.cn/sstd521/refactor/194211)
+[美团2019技术](https://s3plus.meituan.net/v1/mss_e63d09aec75b41879dcb3069234793ac/file/%E7%BE%8E%E5%9B%A2%E7%82%B9%E8%AF%842019%E5%B9%B4%E6%8A%80%E6%9C%AF%E5%B9%B4%E8%B4%A7.pdf)
