@@ -669,3 +669,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [flink入门到进阶](https://www.infoq.cn/theme/28)
 
 [Elasticsearch 索引设计](https://mp.weixin.qq.com/s/Fc5LhiLJIeCtstl9OFeqdQ)
+
+[linux文件删除后，空间未释放](https://zhuanlan.zhihu.com/p/102635887)
