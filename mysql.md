@@ -154,3 +154,5 @@ mysql进行表关联查询时，关联字段两个表字段类型不一致时，
 [mysql 加锁过程](https://www.cnblogs.com/crazylqy/p/7612230.html)
 
 [mysql redolog](https://www.jianshu.com/p/4bcfffb27ed5)
+
+[innodb](https://www.cnblogs.com/luckcs/articles/7298914.html)
