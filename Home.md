@@ -1,1 +1,3 @@
-Welcome to the super-repository wiki!
+* 及格线   只有事实
+* 优秀线   一定的分析
+* 满分线   较好的建议
