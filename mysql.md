@@ -156,3 +156,5 @@ mysql进行表关联查询时，关联字段两个表字段类型不一致时，
 [mysql redolog](https://www.jianshu.com/p/4bcfffb27ed5)
 
 [innodb](https://www.cnblogs.com/luckcs/articles/7298914.html)
+
+[数据的读取和存储方式](https://my.oschina.net/u/1859679/blog/1581379)
