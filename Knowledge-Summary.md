@@ -673,3 +673,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [linux文件删除后，空间未释放](https://zhuanlan.zhihu.com/p/102635887)
 
 [分布式存储 Ceph](https://www.infoq.cn/article/BRjtISYrUdHgec4ODExH)
+
+[openstack ceph](https://zhuanlan.zhihu.com/p/31581145)
