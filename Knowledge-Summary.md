@@ -675,3 +675,5 @@ INSERT sets an exclusive lock on the inserted row. This lock is an index-record 
 [分布式存储 Ceph](https://www.infoq.cn/article/BRjtISYrUdHgec4ODExH)
 
 [openstack ceph](https://zhuanlan.zhihu.com/p/31581145)
+
+[支付业务](http://doc.cocolian.cn/essay/p2p/2018/05/23/p2p/)
